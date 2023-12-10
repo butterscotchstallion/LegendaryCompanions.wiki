@@ -46,4 +46,5 @@ LC['integrations'].insert({
 })
 ```
 9. Rebuild your local copy of Legendary Companions and deploy for testing. You are responsible for making sure your contribution works, but feel free to ask questions if you need help!
+10. Once you're satisfied, open a Pull Request to add your integration!
 
