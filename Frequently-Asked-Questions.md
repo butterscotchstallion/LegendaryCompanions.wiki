@@ -1,8 +1,14 @@
-## Elevator Pitch
+## Elevator Pitch for Mod Authors
 * Have you ever wanted more lore in the world? Here is your chance to add new lore, and bring the heroes of your lore to life!
 * Give players new lore to discover
 * Show off your armor, weapons, and companions by adding related lore
 * Equip these companions with your gear and show it off!
+
+## Elevator Pitch for Mod Users
+* Immerse yourself in the deeper lore of the integrated mods by reading the lore and unlocking new companions
+* Gain an edge against your enemies without becoming too overpowered
+* Add variety to your adventures by bringing new companions with you
+* Check out new companions in a more exciting way than using some item from the tutorial chest
 
 ## Damn that's awesome. How does the mod work?
 * Very simply: combine book pages, form books, create new companions
