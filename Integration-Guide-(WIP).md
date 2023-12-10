@@ -11,27 +11,32 @@ Legendary Companions aims to make the integration process as painless as possibl
 8. Edit `Integrations.lua` and add your integration to the table. See the example below for a minimal configuration
 ```lua
 LC['integrations'].insert({
+    -- This is the name of your mod
     ['Githzerai'] = {
+        -- A list of lore books
         ['books'] = {
             {
+                -- This message appears as a message box to inform the user what is going on
                 ['summonMessage']   = 'The book glows with power and opens a portal!',
+                -- Upon combination of the pages, one of these summoning spells will be cast to summon your companion
                 ['summonSpells']    = {
                     {
                         ['name']       = 'LC_Summon_Githzerai_Legendary',
                         ['entityUUID'] = GTY_LEGENDARY_UUID
                     },
                 },
-                ['entityUUIDs']     = {
-                    GTY_LEGENDARY_UUID,
-                },
+                -- Name of this book item from the root template
                 ['name']            = 'BOOK_LC_Githzerai_Combined_Tome_3',
+                -- Names of the pages that when combined create the above book
                 ['pages']           = {
                     'BOOK_LC_Githzerai_TornPage_01',
                     'BOOK_LC_Githzerai_TornPage_02'
                 },
+                -- When your companion is summoned, it will cast one of these spells on the party
                 ['buffPartySpells'] = {
                     'Target_Bless_3_AI',
                 },
+                -- When your companion is summoned, one of these statuses will be applied to the companion
                 ['selfStatus']      = {
                     'WARMAGIC_GITHYANKI',
                 }
