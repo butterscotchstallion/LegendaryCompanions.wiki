@@ -55,5 +55,5 @@ based on the configuration of that book
 * Perhaps a lore book can buff the companions, which would be beneficial to all companions
 
 ## Okay sounds cool. What do I have to do?
-- Clone this repository and follow the Integration Guide
+- Clone this repository and follow the [Integration Guide](https://github.com/butterscotchstallion/LegendaryCompanions/wiki/Integration-Guide-(WIP))
 
