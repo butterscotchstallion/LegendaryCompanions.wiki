@@ -27,19 +27,21 @@
 * Some examples: 
   * A common book would summon a companion that buffs the party and leaves
   * A rare book could summon an ally that stays with your party and fights with you
-  * A legendary book would summon a powerful ally capable of casting high level spells and other useful abilities. Typically this would be a named hero from your lore and have significant contributions its history
+  * A legendary book would summon a powerful ally capable of casting high level spells and other useful abilities. Typically this would be a named hero from your lore and have significant contributions to its history
+* See also: [Companions by Rarity](https://github.com/butterscotchstallion/LegendaryCompanions/wiki/Companions-By-Rarity)
 
 ## Can I customize what they do?
 * Part of integration is that you will provide root templates which define each companion associated with your lore books
 * Additionally, you can determine what (if any) buffs the companion casts on the party
 * You can also define the equipment set so the companions can show off the cool armor and weapons you've made
 * By convention, the book rarity determines how powerful the companion is
+* See also: [Integration Guide](https://github.com/butterscotchstallion/LegendaryCompanions/wiki/Integration-Guide-(WIP))
 
 ## Why would I want to integrate with Legendary Companions?
 * This allows practically any mod to add immersive and interesting interactions
 * You can show off your work by creating companions that wear armor you created, or even races you created
 * You enjoy lore and want to add more of it to the world
-* You like Muffin and want to collaborate with him
+* You like me and want to collaborate with me
 
 ## How do integrations work?
 * Legendary Companions detects when the player is combining pages, looking for integrated books
