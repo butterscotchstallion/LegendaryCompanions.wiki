@@ -1,7 +1,7 @@
 Legendary Companions aims to make the integration process as painless as possible, and using automation wherever possible
 
 ## Steps
-1. Clone this repository into your mod workspace
+1. Clone this repository into your mod workspace. See also: [How to create a Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 2. Add your characters, pages, and books to `merged.lsf.lsx`
 3. Add your pages and book to `LC_Books.txt`, following the existing patterns
 4. Add equipment for each of your companions to `Equipment.txt`
