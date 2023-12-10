@@ -45,6 +45,7 @@ LC['integrations'].insert({
     }
 })
 ```
-9. Rebuild your local copy of Legendary Companions and deploy for testing. You are responsible for making sure your contribution works, but feel free to ask questions if you need help!
-10. Once you're satisfied, open a Pull Request to add your integration!
+9. Add your Torn Pages to treasure tables throughout the world, wherever makes the most sense for your lore. [Check out this spreadsheet to find Treasure Tables](https://docs.google.com/spreadsheets/d/1rywYHTKG51CGMYOygXjRMz96Nzi_CnffbLvsNpE8b2I/edit?usp=sharing) *Note:* if you add new items to a trader NPC, you must Long Rest before they refresh their inventory
+10. Rebuild your local copy of Legendary Companions and deploy for testing. You are responsible for making sure your contribution works, but feel free to ask questions if you need help!
+11. Once you're satisfied, open a Pull Request to add your integration!
 
