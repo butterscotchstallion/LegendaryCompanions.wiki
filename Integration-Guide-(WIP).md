@@ -10,36 +10,40 @@ Legendary Companions aims to make the integration process as painless as possibl
 7. (Optional) If you want unique buffs for your companions, add them to `LC_Summons_Buffs.txt`. Otherwise, use existing spells. *Note:* because these companions are automated, they are unable to cast spells which require manual targeting. You can see examples of how I turned targeted spells into AOE spells usable by automated companions
 8. Edit `Integrations.lua` and add your integration to the table. See the example below for a minimal configuration
 ```lua
-LC['integrations'].insert({
-    -- This is the name of your mod
-    ['Githzerai'] = {
-        -- A list of lore books
-        ['books'] = {
-            {
-                -- This message appears as a message box to inform the user what is going on
-                ['summonMessage']   = 'The book glows with power and opens a portal!',
-                -- Upon combination of the pages, one of these summoning spells will be cast to summon your companion
-                ['summonSpells']    = {
-                    {
-                        ['name']       = 'LC_Summon_Githzerai_Legendary',
-                        ['entityUUID'] = GTY_LEGENDARY_UUID
-                    },
+LC['integrationManager'].AddIntegration({
+    ['name']  = 'FollowersOfZerthimon',
+    -- A list of lore books
+    ['books'] = {
+        {
+            -- Name of this book item from the root template
+            ['name']            = 'BOOK_LC_Githzerai_Combined_Tome_3',
+            -- Names of the pages that when combined create the above book
+            ['pages']           = {
+                'BOOK_LC_Githzerai_TornPage_01',
+                'BOOK_LC_Githzerai_TornPage_02',
+            },
+            -- This message appears as a message box to inform the user what is going on
+            ['summonMessage']   = DEFAULT_SUMMON_MESAGE,
+            -- Upon combination of the pages, one of these summoning spells will be cast randomly
+            -- to summon your companion
+            ['summonSpells']    = {
+                {
+                    -- Name of the summoning spell in LC_Summons.txt
+                    ['name']       = 'LC_Summon_Githzerai_Legendary',
+                    -- This should match the UUID of the character
+                    ['entityUUID'] = '4973f064-fe29-4857-89fb-a18af7a5d02a',
+                    -- This determines the power level and lifetime of the summoned
+                    -- companion
+                    ['rarity']     = RARITY_LEGENDARY,
                 },
-                -- Name of this book item from the root template
-                ['name']            = 'BOOK_LC_Githzerai_Combined_Tome_3',
-                -- Names of the pages that when combined create the above book
-                ['pages']           = {
-                    'BOOK_LC_Githzerai_TornPage_01',
-                    'BOOK_LC_Githzerai_TornPage_02'
-                },
-                -- When your companion is summoned, it will cast one of these spells on the party
-                ['buffPartySpells'] = {
-                    'Target_Bless_3_AI',
-                },
-                -- When your companion is summoned, one of these statuses will be applied to the companion
-                ['selfStatus']      = {
-                    'WARMAGIC_GITHYANKI',
-                }
+            },
+            -- When your companion is summoned, it will cast one of these spells on the party
+            ['buffPartySpells'] = {
+                'Target_Bless_3_AI',
+            },
+            -- When your companion is summoned, one of these statuses will be applied to the companion
+            ['selfStatus']      = {
+                'WARMAGIC_GITHYANKI',
             }
         }
     }
