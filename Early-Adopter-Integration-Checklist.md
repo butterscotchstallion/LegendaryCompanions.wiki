@@ -1,4 +1,4 @@
-I'm thrilled that you would like to collaborate. To make this easier, I am willing to do most of the work to build the integration.
+I'm thrilled that you would like to collaborate.
 
 ## Cool, what do you need from me?
 1. Lore for the book. These books are typically not long, 1-2 pages at most
