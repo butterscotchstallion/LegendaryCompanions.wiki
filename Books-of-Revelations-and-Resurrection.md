@@ -1,6 +1,6 @@
 Aside from lore books which summon the initial companion, there are other books that can be immensely helpful on your adventures
 
-# Book of Revelations (AKA Companions Upgrade Books)
+# Books of Revelations (AKA Companion Upgrade Books)
 * Like regular lore books, finding and combining two pages can form a new book
 * These books can upgrade your companion by granting new passives and optionally setting the level of the companion
 * You can show a message to the user describing what's happening
