@@ -1,4 +1,4 @@
-Handling companion death is still being decided. Some possible approaches are detailed below
+Handling companion death is still being decided. Some possible approaches are detailed below. These could also be tuned based on the difficulty
 
 ## Permadeath
 * Makes companions more exciting because there is something at stake - a companion you've read about and with which you've formed a bond
