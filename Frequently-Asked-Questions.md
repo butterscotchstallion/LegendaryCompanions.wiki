@@ -33,7 +33,7 @@
   * A common book would summon a companion that buffs the party and leaves
   * A rare book could summon an ally that stays with your party and fights with you
   * A legendary book would summon a powerful ally capable of casting high level spells and other useful abilities. Typically this would be a named hero from your lore and have significant contributions to its history
-* See also: [Companions by Rarity](https://github.com/butterscotchstallion/LegendaryCompanions/wiki/Companions-By-Rarity)
+* See also: [Companions](https://github.com/butterscotchstallion/LegendaryCompanions/wiki/Companions)
 
 ## Can I customize what they do?
 * Part of integration is that you will provide root templates which define each companion associated with your lore books
