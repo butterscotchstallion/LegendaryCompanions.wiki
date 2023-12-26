@@ -17,6 +17,11 @@
 * When combined, these pages form a book which contains unique lore based on your mod
 * When the book is created, a companion appears based on the lore
 
+## Are these like custom hirelings?
+* They share similarities, but Legendary Companions are immersive, automated (could be an option to allow player control) companions that are directly tied to new and unique lore placed throughout the world
+* Unlike hirelings, they can be upgraded through discovering more lore
+* They can and will use tadpole powers if available
+
 ## Wait, I don't have any room in my party for new companions!
 * The companions are actually summons attached to the player that combines the book
 * This means players can enjoy these companions without sending anyone back to camp
