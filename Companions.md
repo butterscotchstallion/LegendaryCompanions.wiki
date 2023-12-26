@@ -1,5 +1,5 @@
 ## Companion power is based on rarity
-You should customize each companion based on your own lore and judgement, but the below table suggests a pattern for determining power levels.
+You should customize each companion based on your own lore and judgment, but the below table suggests a pattern for determining power levels.
 
 | Rarity        | Abilities           | Lifetime           |
 | ------------- | --------------------|--------------------|
